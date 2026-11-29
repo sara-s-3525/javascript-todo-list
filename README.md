@@ -2,7 +2,9 @@
 
 An interactive To-Do List application built with HTML, CSS, and JavaScript.
 
+## 🖥️ Project Preview
 
+![JavaScript To-Do List](sara-todo-preview.png)
 
 ## 📌 About the Project
 
