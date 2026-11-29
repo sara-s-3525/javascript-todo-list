@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <title>ToDo List</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row justify-content-center mt-4">
+        <div class="col-10 col-md-6">
+          <header class="d-flex align-items-center">
+            <i class="bi bi-calendar2-check"></i>
+            <h3 class="text-secondary ms-2 mb-0">My Daily Tasks</h3>
+          </header>
+
+          <form id="item-form" class="my-4">
+            <div class="mb-3">
+              <label for="item-input" class="form-lebal"
+                >What's your next task?</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="item-input"
+                placeholder="Enter your text... "
+              />
+              <div id="input-invalid" class="form-text text-danger">
+                
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-sm btm-dark">
+              <i class="bi bi-plus"></i>
+              Add Task
+            </button>
+          </form>
+
+          <div>
+            <input
+              type="text"
+              id="filter"
+              class="form-control form-control-sm"
+              placeholder="Search your tasks..."
+            />
+          </div>
+
+          <ul id="item-list" class="my-4 p-0">
+            <li class="list-item">
+              <i class="bi bi-x remove-item"></i>
+              Finish html project
+            </li>
+
+            <li class="list-item">
+              <i class="bi bi-x"></i>
+              Finish css project
+            </li>
+
+            <li class="list-item">
+              <i class="bi bi-x"></i>
+              Finish JavaScript project
+            </li>
+
+            <li class="list-item">
+              <i class="bi bi-x"></i>
+              Finish react project
+            </li>
+          </ul>
+
+          <div class="d-grid">
+            <button id="items-clear" class="btn btn-outline-dark" type="button">
+              Clear All Tasks
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
